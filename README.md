@@ -61,5 +61,3 @@ React app (converted from a Webflow design) with a guided valuation form, charts
 ## Notes
 
 This repository is a public case study only. The source code, scraped data, trained models and retired service endpoints stay private. Worthify was a team project; product names, visual identity, demo media and project materials appear here for portfolio and historical documentation. See [NOTICE.md](NOTICE.md).
-
-*This write-up was prepared with AI assistance, based on a review of the team's original code and data.*
